@@ -14,7 +14,7 @@ You can also request a quote on [Monethic](https://monethic.io) or [Cantina](htt
 
 ---
 
-Current public reports count: *87*
+Current public reports count: *91*
 
 ---
 ## Private & Solo Audits
@@ -49,6 +49,11 @@ Current public reports count: *87*
 
 | Protocol | Type | Report |
 | - | - | :-: |
+| [Stellar](https://stellarchain.io) - Stellar Core Protocol 23 Changes (L1)  | C++, C, Rust | [📄 Report.pdf](https://github.com/oak-security/audit-reports/blob/af6e90f51466aa3389ee5e1f55f19856409bb9b0/Stellar/2025-10-17%20Audit%20Report%20-%20Stellar%20Core%20Protocol%2023%20Changes%20v1.0.pdf) |
+| [Stellar](https://stellarchain.io) - Soroban - rs-soroban-env | Rust | [📄 Report.pdf](https://github.com/oak-security/audit-reports/blob/af6e90f51466aa3389ee5e1f55f19856409bb9b0/Stellar/2025-10-17%20Audit%20Report%20-%20Stellar%20Core%20Protocol%2023%20Changes%20v1.0.pdf) |
+| [Via Labs](https://vialabs.tech) - Via Labs Stellar Contracts  | Rust | [📄 Report.pdf](https://hashlock.com/wp-content/uploads/2025/05/VIA-Labs-Stellar-Smart-Contract-Audit-Report-Final-Report-v5.pdf) |
+| [STBL](https://www.stbl.com) - STBL Stellar Core Contracts  | Rust | [📄 Report.pdf](https://hashlock.com/wp-content/uploads/2026/06/STBL-Smart-Contract-Audit-Report-Final-Report-v5.pdf) |
+| [Pruv Finance](https://pruv.finance/) - Pruv Finance Tokenization Platform  | Rust, Solidity | [📄 Report.pdf](https://hashlock.com/wp-content/uploads/2025/10/Pruv-Finance-4th-Smart-Contract-Audit-Report-Solidity-Final-Report-v1.pdf) |
 | [Arkeo Network](https://arkeo.network) - Arkeo Chain  | Golang, Cosmos SDK | [📄 Report.pdf](https://github.com/Monethic/portfolio/blob/main/audit-reports/Blockchain%20Audit%20Report%20-%20Arkeo%20-%20Final.pdf) |
 | [Unhosted Wallet](https://unhosted.com) - Unhosted Wallet Extension Core & Backend Services | TypeScript, Extension, Wallet | [📄 Report.pdf](https://github.com/Enigma-Dark/security-review-reports/blob/main/2025-03_Security_Review_Penetration_Testing_Unhosted%20Wallet_Extension%20Core_%26_Backend_Services.pdf) |
 | [Aave](https://aave.com) - Aave on Aptos Core v3.0.2  | MOVE, Aptos, Aave v3 | [📄 Report.pdf](https://github.com/aave/aptos-aave-v3/blob/main/audits/Certora%20Aave%20Aptos%20Core%20V3.0.2%20Report.pdf) |
